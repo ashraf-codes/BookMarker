@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BookMarker</title>
+    <!-- * Boostrap file -->
+    <link rel="stylesheet" href="./css/bootstrap.min.css" />
+    <!-- * font awesome -->
+    <link rel="stylesheet" href="./css/all.min.css" />
+    <!-- * media file -->
+    <link rel="stylesheet" href="./css/media.css" />
+    <!-- * style file -->
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+  <body>
+     <div class="container mt-5">
+        <div class="card">
+            <div class="card-header text-center">
+                <h1>BookMarker</h1>
+            </div>
+            <div class="card-body">
+                <form id="bookmarkForm">
+                    <div class="mb-3">
+                        <label class="form-label">website Name:-</label>
+                        <input type="text" class="form-control" id="siteName" placeholder="enter website name" required>
+                        <div class="invalid-feedback">please enter your website name</div>
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label">website link:-</label>
+                        <input type="url" class="form-control" id="siteURL" placeholder="https://example.com" required>
+                        <div class="invalid-feedback">please enter right link starts with http:// or https://</div>
+                    </div>
+                    <button type="submit" class="btn btn-success w-100">add your web site</button>
+                </form>
+
+                <div class="table-container mt-4">
+                    <table class="table table-dark table-striped">
+                        <thead>
+                            <tr>
+                                <th>#</th>
+                                <th>name</th>
+                                <th>visit</th>
+                                <th>delete</th>
+                            </tr>
+                        </thead>
+                        <tbody id="tableBody">
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+
+
+    <script src="./js/java.js"></script>
+    <script src="./js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
